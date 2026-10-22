@@ -36,7 +36,7 @@ HTTPS 또는 지원되는 보안 localhost 출처에서 WebGPU 호환 브라우�
 
 ### 설치형 에디션
 
-릴리스 ZIP 전체를 압축 해제하고 설치 프로그램과 모든 데이터 조각의 배치를 유지하세요. 배포되는 각 구성 요소는 10,000,000바이트 미만이어야 하지만, 복원된 파일과 다운로드한 모델은 더 클 수 있습니다. 해당 버전의 패키지 명세와 설치 요약을 따르세요. 네이티브 PyTorch 설정과 테스트는 설치형 에디션에만 해당하며 HTML 단독 에디션의 기능이 아닙니다.
+[2.7.0 패키지](https://github.com/RDunbar01/Nexus-Adapter-Studio/tree/main/releases/2.7.0)의 모든 파일을 제공된 배치 그대로 함께 다운로드하세요. 번호가 있는 모든 `.nxd` 데이터 파트를 [Start_Nexus.py](https://github.com/RDunbar01/Nexus-Adapter-Studio/blob/main/releases/2.7.0/Start_Nexus.py) 옆에 두고 지원되는 Python으로 `python Start_Nexus.py`를 실행하세요. 확인하기 전에 [해당 가이드](https://github.com/RDunbar01/Nexus-Adapter-Studio/blob/main/releases/2.7.0/README.md)와 설치 요약을 읽으세요. 각 `.nxd` 파트는 **10,000,000바이트 이하**이며 설치 전 개별 배포 파일은 **20,000,000바이트 미만**입니다. 전체 압축 파일, 복원된 앱, 설치된 파일과 다운로드한 모델은 더 클 수 있습니다. 다른 릴리스를 섞지 마세요. 네이티브 PyTorch 설정과 테스트는 설치형 에디션에만 해당하며 HTML 단독 체험판의 기능이 아닙니다.
 
 ## 측정 결과와 한계
 

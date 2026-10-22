@@ -36,7 +36,7 @@ Use a compatible WebGPU browser on HTTPS or a supported secure localhost origin.
 
 ### Installed edition
 
-Extract the complete release ZIP and keep the installer with all data parts. Every distributed component must be smaller than 10,000,000 bytes; reconstructed files and model downloads can be larger. Follow the matching package manifest and installer summary. Native PyTorch settings and tests belong to the installed edition, not the HTML-only edition.
+Download every file in the [2.7.0 package](https://github.com/RDunbar01/Nexus-Adapter-Studio/tree/main/releases/2.7.0) together, retaining the supplied layout. Keep all numbered `.nxd` data parts beside [Start_Nexus.py](https://github.com/RDunbar01/Nexus-Adapter-Studio/blob/main/releases/2.7.0/Start_Nexus.py) and run `python Start_Nexus.py` with the supported interpreter. Read the [matching guide](https://github.com/RDunbar01/Nexus-Adapter-Studio/blob/main/releases/2.7.0/README.md) and installation summary before confirming. Each `.nxd` part is at most **10,000,000 bytes**; each individual distributed file, before installation, is smaller than **20,000,000 bytes**. The complete archive, reconstructed application, installed files and downloaded models can be larger. Do not mix releases. Native PyTorch settings and tests belong to the installed edition, not the HTML-only trial.
 
 ## Evidence and limits
 
